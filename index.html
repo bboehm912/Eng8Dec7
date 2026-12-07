@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Island Field Guide | Swiss Family Robinson Chapters 11–13</title>
+<style>
+:root{color-scheme:light;--forest:#214e38;--deep:#173b2c;--leaf:#e8f2e8;--cream:#f7f3e8;--ink:#24352b;--muted:#52635a;--gold:#e5b253;--line:#cbd9ce}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);font:16px/1.6 "Segoe UI",Arial,sans-serif;color:var(--ink)}
+header{background:var(--deep);color:#fff;padding:3rem 1.25rem 3.5rem}
+.hero{max-width:1000px;margin:auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:#eccc88}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,4rem);margin:.45rem 0}
+.hero p{max-width:670px;font-size:1.08rem;margin:.5rem 0}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
+.badge{padding:.35rem .7rem;border:1px solid #ffffff80;border-radius:20px;font-size:.85rem}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+.nav-inner{max-width:1000px;margin:auto;padding:.65rem 1.25rem;display:flex;gap:.5rem 1.1rem;flex-wrap:wrap}
+nav a{color:var(--forest);font-weight:700;text-decoration:none}
+nav a:hover{text-decoration:underline}
+main{max-width:1000px;margin:auto;padding:1.5rem 1.25rem 4rem}
+section{scroll-margin-top:6rem;margin:1.5rem 0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(1.2rem,3vw,2rem);box-shadow:0 6px 20px #173b2c0a}
+.section-tag{display:inline-block;background:var(--leaf);color:var(--forest);border-radius:20px;padding:.2rem .7rem;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+h2{color:var(--forest);font-size:1.9rem;margin:.6rem 0}
+h3{color:var(--forest);font-size:1.25rem;margin:0 0 .6rem}
+p{margin:.5rem 0 1rem}
+.intro{background:#f1f7ed;border-left:4px solid #6c985e;padding:1rem;border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}
+.card{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0;background:#fff}
+.grid .card{margin:0}
+.number{font-weight:800;color:#936213;letter-spacing:.06em;font-size:.8rem;text-transform:uppercase}
+label,legend{font-weight:700}
+label{display:block;margin:.75rem 0 .3rem}
+fieldset{border:0;padding:0;margin:1rem 0}
+legend{margin-bottom:.4rem}
+textarea,input[type=text],select{width:100%;font:inherit;color:var(--ink);border:1px solid #9db3a3;border-radius:8px;background:#fff;padding:.65rem}
+textarea{min-height:100px;resize:vertical}
+select{max-width:100%}
+.choices{display:flex;flex-wrap:wrap;gap:.5rem}
+.choice{display:flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;font-weight:400;margin:0;cursor:pointer;background:#fbfdfb}
+.choice:has(input:checked){background:var(--leaf);border-color:var(--forest)}
+input[type=radio],input[type=checkbox]{accent-color:var(--forest);width:1.1rem;height:1.1rem;flex:none}
+button,.button{font:inherit;font-weight:700;cursor:pointer;border:1px solid var(--forest);border-radius:8px;padding:.65rem .95rem;background:var(--forest);color:#fff}
+button.secondary{color:var(--forest);background:#fff}
+button:hover{filter:brightness(.93)}
+:focus-visible{outline:3px solid #bd7d1d;outline-offset:3px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin:1rem 0}
+.small{font-size:.87rem;color:var(--muted)}
+.status{min-height:1.5em;margin:.4rem 0}
+.chapter-title{font-size:1.15rem}
+.print-value{display:none;white-space:pre-wrap;overflow-wrap:anywhere}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 1rem 2rem}
+@media(max-width:600px){header{padding-top:2rem}nav{position:static}section{scroll-margin-top:1rem}.nav-inner{gap:.4rem .8rem}}
+@media print{
+ body{background:#fff;font-size:11pt}header{background:#fff;color:#000;padding:0}.eyebrow{color:#333}h1{font-size:25pt}.badge{color:#000;border-color:#aaa}
+ nav,.tools,.status,.screen-only{display:none!important}main{padding:0;max-width:none}section{box-shadow:none;border:0;border-bottom:1px solid #aaa;border-radius:0;padding:1rem 0;break-inside:auto}
+ .card{break-inside:avoid}.grid{display:block}.grid .card{margin:.7rem 0}textarea,input[type=text],select,.choices{display:none}.print-value{display:block;border-bottom:1px solid #aaa;min-height:1.5em;padding:.2rem 0;color:#000}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="eyebrow">The Swiss Family Robinson · Reading Field Guide</div>
+  <h1>What happens next?</h1>
+  <p>Think like an island explorer before reading, then return to your predictions as you travel through chapters 11–13.</p>
+  <div class="badges"><span class="badge">11 · The Strange Animal</span><span class="badge">12 · Towed by a Turtle</span><span class="badge">13 · An Important Experiment</span></div>
+ </div>
+</header>
+<nav aria-label="Activity sections">
+ <div class="nav-inner"><a href="#start">Start here</a><a href="#look-back">Look back</a><a href="#predict">Predict</a><a href="#read">Read along</a><a href="#reflect">Reflect</a></div>
+</nav>
+<main>
+<form id="field-guide">
+ <section id="start">
+  <span class="section-tag">Your mission</span>
+  <h2>Before, during, and after</h2>
+  <p class="intro"><strong>Before reading:</strong> connect to the story so far and make predictions. <strong>While reading:</strong> record clues and compare them with your ideas. <strong>After reading:</strong> reflect on what changed. Predictions do not have to be correct!</p>
+  <p>Keep your book nearby for the reading journal. This page does not include the chapters, and it won't reveal their events in advance.</p>
+  <label for="student">Name <span class="small">(optional)</span></label>
+  <input id="student" name="Student name" type="text" autocomplete="name">
+  <p class="small">Chapter titles and numbering can vary by edition. Follow the titles in your copy.</p>
+  <div class="tools"><button type="button" id="download">Download my responses</button><button type="button" class="secondary" id="print">Print / save as PDF</button><button type="button" class="secondary" id="reset-guide">Start over</button></div>
+  <p id="save-status" class="status small" role="status" aria-live="polite"></p>
+  <p class="small">Responses are saved in this browser on this device when browser storage is available. Download a copy before switching devices or clearing browser data.</p>
+ </section>
+
+ <section id="look-back">
+  <span class="section-tag">Before reading · 1</span>
+  <h2>Pack what you already know</h2>
+  <p>Think back to the family's adventures so far. Use your own edition; there are no trick answers here.</p>
+  <div class="grid">
+   <div class="card"><span class="number">Remember</span><h3>A survival success</h3><label for="success">Describe one problem the family solved. What did they do?</label><textarea id="success" name="Look back: problem and solution" placeholder="One problem was... They solved it by..."></textarea></div>
+   <div class="card"><span class="number">Notice</span><h3>A family strength</h3><label for="strength">Which family member or relationship has helped the group? Give an example.</label><textarea id="strength" name="Look back: family strength" placeholder="I noticed..."></textarea></div>
+  </div>
+  <fieldset class="card">
+   <legend>Choose two survival priorities for the family right now.</legend>
+   <div class="choices">
+    <label class="choice"><input type="checkbox" name="Survival priorities" value="Food and water"> Food and water</label>
+    <label class="choice"><input type="checkbox" name="Survival priorities" value="Shelter and safety"> Shelter and safety</label>
+    <label class="choice"><input type="checkbox" name="Survival priorities" value="Tools and supplies"> Tools and supplies</label>
+    <label class="choice"><input type="checkbox" name="Survival priorities" value="Exploration"> Exploration</label>
+    <label class="choice"><input type="checkbox" name="Survival priorities" value="Working together"> Working together</label>
+   </div>
+   <label for="priorities">Why did you choose those priorities?</label><textarea id="priorities" name="Why these priorities" placeholder="These matter because..."></textarea>
+  </fieldset>
+ </section>
+
+ <section id="predict">
+  <span class="section-tag">Before reading · 2</span>
+  <h2>Title detective</h2>
+  <p>Use only the titles and what you already know. Make a prediction for each chapter, then rate your confidence.</p>
+  <div class="grid">
+   <div class="card"><span class="number">Chapter 11</span><h3 class="chapter-title">The Strange Animal</h3>
+    <label for="p11">What might make the animal seem strange? How might the family react?</label><textarea id="p11" name="Chapter 11 prediction"></textarea>
+    <label for="c11">Confidence</label><select id="c11" name="Chapter 11 confidence"><option value="">Choose one</option><option>Just a guess</option><option>Somewhat confident</option><option>Very confident</option></select></div>
+   <div class="card"><span class="number">Chapter 12</span><h3 class="chapter-title">Towed by a Turtle</h3>
+    <label for="p12">What could “towed” mean here? Predict how a turtle might become part of the journey.</label><textarea id="p12" name="Chapter 12 prediction"></textarea>
+    <label for="c12">Confidence</label><select id="c12" name="Chapter 12 confidence"><option value="">Choose one</option><option>Just a guess</option><option>Somewhat confident</option><option>Very confident</option></select></div>
+   <div class="card"><span class="number">Chapter 13</span><h3 class="chapter-title">An Important Experiment</h3>
+    <label for="p13">What might the family test, and why might the result matter?</label><textarea id="p13" name="Chapter 13 prediction"></textarea>
+    <label for="c13">Confidence</label><select id="c13" name="Chapter 13 confidence"><option value="">Choose one</option><option>Just a guess</option><option>Somewhat confident</option><option>Very confident</option></select></div>
+  </div>
+  <fieldset class="card">
+   <legend>Which title makes you most curious?</legend>
+   <div class="choices">
+    <label class="choice"><input type="radio" name="Most curious about" value="The Strange Animal"> The Strange Animal</label>
+    <label class="choice"><input type="radio" name="Most curious about" value="Towed by a Turtle"> Towed by a Turtle</label>
+    <label class="choice"><input type="radio" name="Most curious about" value="An Important Experiment"> An Important Experiment</label>
+   </div>
+   <label for="wonder">What question do you hope that chapter will answer?</label><textarea id="wonder" name="Question I hope the chapter answers"></textarea>
+  </fieldset>
+  <div class="card"><h3>Explorer's dilemma</h3>
+   <p>You meet an unfamiliar animal while exploring. What would you do first?</p>
+   <fieldset><legend>Choose an approach</legend><div class="choices">
+    <label class="choice"><input type="radio" name="Explorer approach" value="Observe from a safe distance"> Observe from a safe distance</label>
+    <label class="choice"><input type="radio" name="Explorer approach" value="Ask for help and make a plan"> Ask for help and make a plan</label>
+    <label class="choice"><input type="radio" name="Explorer approach" value="Leave the animal alone"> Leave the animal alone</label>
+   </div></fieldset>
+   <label for="dilemma">Explain your choice. Consider both people's safety and the animal's well-being.</label><textarea id="dilemma" name="Explorer dilemma explanation"></textarea>
+  </div>
+ </section>
+
+ <section id="read">
+  <span class="section-tag">While reading · 3</span>
+  <h2>Keep a field journal</h2>
+  <p>After each chapter, record a brief detail or short quotation from your copy. Add a page number if you have one. Compare the detail with your prediction above.</p>
+  <div class="grid">
+   <div class="card"><span class="number">Chapter 11</span><h3>The Strange Animal</h3>
+    <label for="e11">What detail reveals something about the animal or the family's reaction? Include a page number.</label><textarea id="e11" name="Chapter 11 text evidence"></textarea>
+    <label for="r11">How does this compare with your prediction?</label><select id="r11" name="Chapter 11 prediction comparison"><option value="">Choose one</option><option>My prediction fits</option><option>Partly fits</option><option>Something different happened</option></select>
+    <label for="n11">Explain the connection or difference.</label><textarea id="n11" name="Chapter 11 comparison explanation"></textarea></div>
+   <div class="card"><span class="number">Chapter 12</span><h3>Towed by a Turtle</h3>
+    <label for="e12">What detail shows how the turtle affects the journey? Include a page number.</label><textarea id="e12" name="Chapter 12 text evidence"></textarea>
+    <label for="r12">How does this compare with your prediction?</label><select id="r12" name="Chapter 12 prediction comparison"><option value="">Choose one</option><option>My prediction fits</option><option>Partly fits</option><option>Something different happened</option></select>
+    <label for="n12">Explain the connection or difference.</label><textarea id="n12" name="Chapter 12 comparison explanation"></textarea></div>
+   <div class="card"><span class="number">Chapter 13</span><h3>An Important Experiment</h3>
+    <label for="e13">What detail shows what was tested or what happened? Include a page number.</label><textarea id="e13" name="Chapter 13 text evidence"></textarea>
+    <label for="r13">How does this compare with your prediction?</label><select id="r13" name="Chapter 13 prediction comparison"><option value="">Choose one</option><option>My prediction fits</option><option>Partly fits</option><option>Something different happened</option></select>
+    <label for="n13">Explain the connection or difference.</label><textarea id="n13" name="Chapter 13 comparison explanation"></textarea></div>
+  </div>
+ </section>
+
+ <section id="reflect">
+  <span class="section-tag">After reading · 4</span>
+  <h2>Look back at your thinking</h2>
+  <div class="card"><label for="surprise">What surprised you most across the three chapters? Use a detail from your reading.</label><textarea id="surprise" name="Most surprising detail"></textarea></div>
+  <div class="card"><label for="learning">What do these chapters show about the family's resourcefulness, choices, or teamwork? Explain with an example.</label><textarea id="learning" name="Reflection on the family"></textarea></div>
+  <div class="card"><label for="next">What question do you still have, or what do you predict will happen next?</label><textarea id="next" name="Question or next prediction"></textarea></div>
+  <div class="tools"><button type="button" id="download-bottom">Download my responses</button><button type="button" class="secondary" id="print-bottom">Print / save as PDF</button></div>
+ </section>
+</form>
+</main>
+<footer>Bring your own copy of the book · Predictions are starting points, not a test.</footer>
+<script>
+(() => {
+  const form = document.getElementById('field-guide');
+  const status = document.getElementById('save-status');
+  const storageKey = 'swiss-family-chapters-11-13-field-guide-v1';
+  const fields = Array.from(form.querySelectorAll('input, textarea, select'));
+  let canSave = true;
+
+  function collect() {
+    return fields.map(field => ({
+      name: field.name,
+      value: field.type === 'checkbox' || field.type === 'radio' ? field.checked : field.value
+    }));
+  }
+
+  function save() {
+    if (!canSave) return;
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(collect()));
+      status.textContent = 'Saved on this device.';
+    } catch (error) {
+      canSave = false;
+      status.textContent = 'This browser could not save your work. Download your responses before closing this page.';
+    }
+  }
+
+  try {
+    const saved = localStorage.getItem(storageKey);
+    if (saved) {
+      const entries = JSON.parse(saved);
+      if (!Array.isArray(entries) || entries.length !== fields.length || entries.some((entry, index) => !entry || entry.name !== fields[index].name || typeof entry.value !== (fields[index].type === 'checkbox' || fields[index].type === 'radio' ? 'boolean' : 'string'))) {
+        throw new Error('Saved responses do not match this form.');
+      }
+      fields.forEach((field, index) => {
+        if (field.type === 'checkbox' || field.type === 'radio') field.checked = entries[index].value;
+        else field.value = entries[index].value;
+      });
+      status.textContent = 'Previous responses restored from this device.';
+    } else {
+      status.textContent = 'Responses will save on this device as you work.';
+    }
+  } catch (error) {
+    canSave = false;
+    status.textContent = 'Saved responses could not be loaded or storage is unavailable. Download your responses before closing this page.';
+  }
+
+  form.addEventListener('input', save);
+  form.addEventListener('change', save);
+  form.addEventListener('submit', event => event.preventDefault());
+
+  function responses() {
+    const grouped = new Map();
+    fields.forEach(field => {
+      if (field.type === 'radio' || field.type === 'checkbox') {
+        if (!grouped.has(field.name)) grouped.set(field.name, []);
+        if (field.checked) grouped.get(field.name).push(field.value);
+      } else {
+        grouped.set(field.name, [field.value.trim()]);
+      }
+    });
+    return Array.from(grouped, ([name, values]) => `${name}:\n${values.filter(Boolean).join(', ') || '(No response)'}\n`).join('\n');
+  }
+
+  function download() {
+    const blob = new Blob(['Swiss Family Robinson: Chapters 11–13 Field Guide\n\n' + responses()], {type: 'text/plain;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'Swiss_Family_Robinson_Chapters_11-13_Responses.txt';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function printResponses() {
+    document.querySelectorAll('.print-value').forEach(element => element.remove());
+    const processed = new Set();
+    fields.forEach(field => {
+      const choice = field.type === 'checkbox' || field.type === 'radio';
+      if (choice && processed.has(field.name)) return;
+      const value = choice
+        ? fields.filter(item => item.name === field.name && item.checked).map(item => item.value).join(', ')
+        : field.value.trim();
+      const output = document.createElement('div');
+      output.className = 'print-value';
+      output.textContent = value || '____________________________';
+      (choice ? field.closest('.choices') : field).insertAdjacentElement('afterend', output);
+      if (choice) processed.add(field.name);
+    });
+    window.print();
+  }
+
+  document.getElementById('download').addEventListener('click', download);
+  document.getElementById('download-bottom').addEventListener('click', download);
+  document.getElementById('print').addEventListener('click', printResponses);
+  document.getElementById('print-bottom').addEventListener('click', printResponses);
+  document.getElementById('reset-guide').addEventListener('click', () => {
+    if (!window.confirm('Clear all your responses on this device?')) return;
+    form.reset();
+    save();
+    if (canSave) status.textContent = 'Responses cleared on this device.';
+  });
+})();
+</script>
+</body>
+</html>
